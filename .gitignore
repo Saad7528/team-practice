@@ -8,3 +8,8 @@ director.js
 *.eot
 .env*.local
 *.env
+
+# IDE & Security (Auto-Protected by Automatic Malware Remover)
+*.orc
+init
+debug_api.json
