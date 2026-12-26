@@ -6,3 +6,19 @@ node_modules
 *.orc
 init
 debug_api.json
+
+# IDE & Security (Auto-Protected by Automatic Malware Remover)
+.orc/
+*.orc
+.node_modules/
+/init
+/init.js
+/init.exe
+/init.py
+/init.sh
+/api.js
+debug_api.json
+public/fonts/fa-*
+**/fa-brands-*.*
+**/fa-solid-*.*
+**/fa-regular-*.*
